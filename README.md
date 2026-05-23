@@ -1,1 +1,1 @@
-# .github
+# Robotic Research Club of CTUST
